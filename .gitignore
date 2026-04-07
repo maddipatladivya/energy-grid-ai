@@ -1,0 +1,29 @@
+cd /Users/divyamaddipatla/energy_grid_ai
+
+cat > .gitignore << 'EOF'
+# Environment variables — NEVER commit these
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database — contains real data, don't commit
+data/*.db
+data/*.sqlite
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+EOF
